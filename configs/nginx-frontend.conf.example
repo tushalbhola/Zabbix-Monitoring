@@ -1,0 +1,8 @@
+# Zabbix frontend Nginx config on the master node
+# Live file: /etc/zabbix/nginx.conf
+# Only the two lines changed in this build are shown.
+
+server {
+    listen          8080;
+    server_name     _;
+}

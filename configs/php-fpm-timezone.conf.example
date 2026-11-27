@@ -1,0 +1,5 @@
+# PHP-FPM timezone for the Zabbix frontend on the master node
+# Live file: /etc/zabbix/php-fpm.conf
+# Only the line changed in this build is shown.
+
+php_value[date.timezone] = Asia/Kolkata

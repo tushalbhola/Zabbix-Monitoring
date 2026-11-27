@@ -1,0 +1,14 @@
+# Zabbix Agent 2 config on server1 (10.0.1.173)
+# Live file: /etc/zabbix/zabbix_agent2.conf
+
+# Master allowed to poll this agent for passive checks (TCP 10050)
+Server=10.0.1.162
+
+# Where this agent pushes active checks (TCP 10051)
+ServerActive=10.0.1.162
+
+# Must match the host name in the Zabbix UI exactly, otherwise
+# the server rejects the data with "host not found"
+Hostname=server1
+
+ListenPort=10050

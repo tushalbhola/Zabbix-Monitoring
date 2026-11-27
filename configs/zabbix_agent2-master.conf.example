@@ -1,0 +1,12 @@
+# Zabbix Agent 2 config on the master node (zabbix-master, 10.0.1.162)
+# Live file: /etc/zabbix/zabbix_agent2.conf
+# The master monitors itself through localhost.
+
+Server=127.0.0.1
+ServerActive=127.0.0.1
+
+# Must match the pre-built host name in the Zabbix UI exactly.
+# This is different from the OS hostname, which is zabbix-master.
+Hostname=Zabbix server
+
+ListenPort=10050

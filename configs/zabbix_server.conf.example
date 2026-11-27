@@ -1,0 +1,20 @@
+# Zabbix Server config for this build
+# Live file on master: /etc/zabbix/zabbix_server.conf
+# This is a sanitized copy of the settings that matter. The real DB password
+# is set on the node only and is never committed.
+
+# Port where agents push active checks. Verify in the UI System information
+# widget (Zabbix server is running Yes, Details localhost:10051) or with:
+#   sudo ss -tlnp | grep 10051
+ListenPort=10051
+
+# Database connection. MySQL runs on the same node, localhost only.
+DBHost=localhost
+DBName=zabbix
+DBUser=zabbix
+DBPassword=<DB_PASSWORD>
+
+# Everything else (StartPollers, StartTrappers, StartHTTPPollers,
+# CacheSize, HistoryCacheSize, Timeout, etc.) is left at the defaults
+# for this lab size. StartHTTPPollers is the process that runs the
+# web scenarios for both Nginx sites.
